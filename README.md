@@ -44,8 +44,8 @@ This project is functionally complete as the first version of **The Black Hand C
 
 ## Database
 
-* SQLite (if used)
-* Firebase / MySQL (if applicable)
+* SQLite (soon)
+* Firebase / MySQL (soon) 
 
 ## Development Tools
 
